@@ -66,4 +66,8 @@ Mô hình được huấn luyện trên bộ dữ liệu thực nghiệm độc 
 
 ---
 
-## 📂 Cấu Trúc Thư Mục Dự Án
+## Các giải thưởng dự án này đạt được
+* Giải nhất miến bắc cuộc thi VDEC-2025 (Cuộc thi sáng tạo và thiết kế kỹ thuât Việt Nam năm 2025)
+* Giải khuyến khích cuộc thi VDEC-2025 (Cuộc thi sáng tạo và thiết kế kỹ thuât Việt Nam năm 2025)
+* Giải ba cấp trường cuộc thị sinh viên nghiên cứu khoa học Đại học Bách Khoa Hà Nội năm 2026
+* Giải nhì cấp đại học cuộc thị sinh viên nghiên cứu khoa học Đại học Bách Khoa Hà Nội năm 2026
