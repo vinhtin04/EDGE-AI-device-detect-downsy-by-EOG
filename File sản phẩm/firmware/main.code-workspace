@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"omp.h": "c",
+			"string.h": "c",
+			"stdio.h": "c",
+			"stdlib.h": "c",
+			"task.h": "c"
+		}
+	}
+}
