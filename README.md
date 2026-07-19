@@ -72,3 +72,7 @@ Mô hình được huấn luyện trên bộ dữ liệu thực nghiệm độc 
 * Giải ba cấp trường cuộc thị sinh viên nghiên cứu khoa học Đại học Bách Khoa Hà Nội năm 2026
 * Giải nhì cấp đại học cuộc thị sinh viên nghiên cứu khoa học Đại học Bách Khoa Hà Nội năm 2026
 * Giải nhất hội đồng bảo vệ tốt nghiệp Đại học Bách Khoa Hà Nội năm 2026
+
+## Video
+* Video giới thiệu đề tài và sản phầm: https://youtu.be/0Er4bYOPb20
+* Videl quá trình phát triển: https://youtu.be/pdW0SxDvU3A
